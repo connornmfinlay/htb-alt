@@ -1,5 +1,7 @@
 # htb-alt — a private pentest-training lab
 
+[![CI](https://github.com/connornmfinlay/htb-alt/actions/workflows/ci.yml/badge.svg)](https://github.com/connornmfinlay/htb-alt/actions/workflows/ci.yml) · [See it on my portfolio](https://connornmfinlay.github.io/projects/#htb-alt)
+
 A self-hosted, HTB-style practice range for building penetration-testing skills
 for interviews. A **Kali attacker** container faces a set of **intentionally
 vulnerable training targets** on an isolated network, with an optional
@@ -117,3 +119,9 @@ interviewing for.
   your `notes/` + `attacker/work/` by default.
 - Keep the lab off your production/home network.
 - AWS: free-tier only, and set a $1 Budgets alarm as a backstop.
+
+## Related projects
+
+- [zap-testing-env](https://github.com/connornmfinlay/zap-testing-env): one-command web security lab
+- [agentwatch](https://github.com/connornmfinlay/agentwatch): monitoring and guardrails for AI coding agents
+- [Portfolio](https://connornmfinlay.github.io/) and [CV](https://connornmfinlay.github.io/cv/)
