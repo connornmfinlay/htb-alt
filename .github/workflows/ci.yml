@@ -22,8 +22,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Shellcheck
-        run: shellcheck --severity=warning --external-sources lab lib/*.sh aws/*.sh windows/*.sh
+      - name: Shellcheck # SC2034 misfires on variables that lib/common.sh sets for other scripts
+        run: shellcheck --severity=warning --external-sources --exclude=SC2034 lab lib/*.sh aws/*.sh windows/*.sh
       - name: Compose files
         run: for f in targets/*/compose.yml; do docker compose -f "$f" config --quiet; done
       - name: Python and JSON
